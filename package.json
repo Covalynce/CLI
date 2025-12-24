@@ -1,0 +1,32 @@
+{
+  "name": "covalynce-platform",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "dev": "npm run dev --workspaces",
+    "cli:build": "cd apps/cli && npm run build",
+    "cli:dev": "cd apps/cli && npm run dev",
+    "core:build": "cd packages/core && npm run build",
+    "core:dev": "cd packages/core && npm run dev"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@playwright/test": "^1.57.0"
+  },
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "dev": "npm run dev --workspaces",
+    "cli:build": "cd apps/cli && npm run build",
+    "cli:dev": "cd apps/cli && npm run dev",
+    "core:build": "cd packages/core && npm run build",
+    "core:dev": "cd packages/core && npm run dev",
+    "test:e2e": "playwright test",
+    "test:e2e:ui": "playwright test --ui"
+  }
+}
+
